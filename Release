@@ -1,0 +1,20 @@
+Origin: KJ Studio
+Label: KJ 源
+Suite: stable
+Version: 1.0
+Codename: ios
+Architectures: iphoneos-arm iphoneos-arm64
+Components: main
+Description: KJ 自用插件源
+Packages:
+ 388d5637e67adb78c22c5021454783d9 44466 Packages
+ b04a3bd935065833b811a583a8c7e481a8807217 44466 Packages
+ 1a3ba654f80a6dfdecd5c8a34e7d800057e3f479f61f19fa882d9ae8330ec588 44466 Packages
+Packages.gz:
+ 507270f054023bf30009df218b74be7d 10432 Packages.gz
+ fb814f7a59203701ea1b187aa8be6ed83836a3f5 10432 Packages.gz
+ f1fdb8b861e5ca42a305e28c32ed2a9e935c8136058198e68903ce67b82c7e53 10432 Packages.gz
+Packages.bz2:
+ d9fa5761648f03246474116eed126d71 9259 Packages.bz2
+ b8dd40daccd50e53b3a6e56b514c47da27cdabf9 9259 Packages.bz2
+ ca2cbbdc4cc858516634b659825f9650f20074008edd6f01fe4695ae374a1076 9259 Packages.bz2

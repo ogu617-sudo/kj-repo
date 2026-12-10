@@ -1,0 +1,1271 @@
+Package: com.kj.remote
+Version: 2.5.0
+Architecture: iphoneos-arm64
+Name: KJ Remote Control
+Depends: mobilesubstrate
+Description: 越狱端受控组件（网页控制版）：置顶「保持安静」窗口、远程触摸/按键/文字注入。本版不含截屏。
+Maintainer: kj
+Section: Tweaks
+Installed-Size: 55
+Filename: ./debs/KJRemote-2.5-rootless.deb
+Size: 56556
+MD5sum: 47ba6a016cb5b3200fe83f82695eabb1
+SHA1: f6f8d7b465d81e5dd29bbd0eb7c2522b874bfa47
+SHA256: 3340b2d406a35171648fccbb6bf5f1ab5c3ae5ff90a6657032c9d86693161fa7
+
+Package: com.kj.remote
+Version: 2.5.0
+Architecture: iphoneos-arm
+Name: KJ Remote Control
+Depends: mobilesubstrate
+Description: 越狱端受控组件（网页控制版）：置顶「保持安静」窗口、远程触摸/按键/文字注入。本版不含截屏。
+Maintainer: kj
+Section: Tweaks
+Installed-Size: 55
+Filename: ./debs/KJRemote-2.5-rootful.deb
+Size: 56538
+MD5sum: 060796cef887eacacdeea61eee6f9e73
+SHA1: f2e860766bc083d77c04ee360d1b426c18d8a2d7
+SHA256: 92b80e25c8c446623169ded4f7b1c450c673745450e2198ddee2adfa272fe0c3
+
+Package: com.kj.remote
+Version: 2.6.0
+Architecture: iphoneos-arm64
+Name: KJ Remote Control
+Depends: mobilesubstrate
+Description: 越狱端受控组件（网页控制版）：置顶「保持安静」窗口、远程触摸/按键/文字注入。本版不含截屏。
+Maintainer: kj
+Section: Tweaks
+Installed-Size: 54
+Filename: ./debs/KJRemote-2.6-rootless.deb
+Size: 55940
+MD5sum: 603b2f8c6119e71600496bc072c17b17
+SHA1: 7e054e42feddce69db9e195c05515c4f66a88332
+SHA256: c11de42e98217e7e6129262c0f95888176cbc801222733a20a3b797c3e49fa8f
+
+Package: com.kj.remote
+Version: 2.6.0
+Architecture: iphoneos-arm
+Name: KJ Remote Control
+Depends: mobilesubstrate
+Description: 越狱端受控组件（网页控制版）：置顶「保持安静」窗口、远程触摸/按键/文字注入。本版不含截屏。
+Maintainer: kj
+Section: Tweaks
+Installed-Size: 54
+Filename: ./debs/KJRemote-2.6-rootful.deb
+Size: 55832
+MD5sum: 8c644377231b835cb4e2b92c2415fe9c
+SHA1: 4e83de5974ef460e98ee1658e4a94cc264133bc7
+SHA256: c86afaacd0589f92fc38bcfd875e85552ffea84c90bf3c50ba91a07cffd3a8a9
+
+Package: com.kj.remote
+Version: 2.7.0
+Architecture: iphoneos-arm64
+Name: KJ Remote Control
+Depends: mobilesubstrate
+Description: 越狱端受控组件（网页控制版）：置顶「保持安静」窗口、远程触摸/按键/文字注入。本版不含截屏。
+Maintainer: kj
+Section: Tweaks
+Installed-Size: 55
+Filename: ./debs/KJRemote-2.7-rootless.deb
+Size: 56374
+MD5sum: a14d673a1bc0ec24cb91a79e57798fff
+SHA1: e9190aa7658f23530a7ee5fe458fcf27e3ff9d4e
+SHA256: ba90536f66ecca697e99d8c774fbe663db0f79376711ff569370484691d472f5
+
+Package: com.kj.remote
+Version: 2.7.0
+Architecture: iphoneos-arm
+Name: KJ Remote Control
+Depends: mobilesubstrate
+Description: 越狱端受控组件（网页控制版）：置顶「保持安静」窗口、远程触摸/按键/文字注入。本版不含截屏。
+Maintainer: kj
+Section: Tweaks
+Installed-Size: 54
+Filename: ./debs/KJRemote-2.7-rootful.deb
+Size: 56274
+MD5sum: 4f942df0ba639684408d797d06c3f163
+SHA1: 71556c781b08343b0a3ec42a912d812716cb8ac5
+SHA256: 1550b6966fa0c5c87f85f342987ebaab920ae53598d812dddf5bc1f4a122893b
+
+Package: com.kj.remote
+Version: 2.8.0
+Architecture: iphoneos-arm64
+Name: KJ Remote Control
+Depends: mobilesubstrate
+Description: 越狱端受控组件（网页控制版）：置顶「保持安静」窗口、远程触摸/按键/文字注入。本版不含截屏。
+Maintainer: kj
+Section: Tweaks
+Installed-Size: 55
+Filename: ./debs/KJRemote-2.8-rootless.deb
+Size: 56426
+MD5sum: c09b88d8ce61512a77e71d83aad8ad9f
+SHA1: df682bbb19726badb94345e7cbf1fd46d9dbad86
+SHA256: 06134eb5d4f7ca8c7a3f3f63a97158297809729838285b695266b269f7add865
+
+Package: com.kj.remote
+Version: 2.8.0
+Architecture: iphoneos-arm
+Name: KJ Remote Control
+Depends: mobilesubstrate
+Description: 越狱端受控组件（网页控制版）：置顶「保持安静」窗口、远程触摸/按键/文字注入。本版不含截屏。
+Maintainer: kj
+Section: Tweaks
+Installed-Size: 54
+Filename: ./debs/KJRemote-2.8-rootful.deb
+Size: 56310
+MD5sum: ca88bc7f91f16f28d4559369b6ffe850
+SHA1: ac8749fcdb89acbd5feb647e1a1be5c4db153239
+SHA256: 1cfe148075b7e8075585540d59dd669135d781e21a20ad238f10a4c138620f41
+
+Package: com.kj.remote
+Version: 2.9.0
+Architecture: iphoneos-arm64
+Name: KJ Remote Control
+Depends: mobilesubstrate
+Description: 越狱端受控组件（网页控制版）：置顶「保持安静」窗口、远程触摸/按键/文字注入。本版不含截屏。
+Maintainer: kj
+Section: Tweaks
+Installed-Size: 55
+Filename: ./debs/KJRemote-2.9-rootless.deb
+Size: 56626
+MD5sum: 24fe7d38d4fab02054cb96ed9833e0a8
+SHA1: 9349779b1f3c01d4ebb263c0cf9a391ed5c54b84
+SHA256: 67852b78e002f798129399920914857baeba7fa2ca95d7ff32566d6a612cb13c
+
+Package: com.kj.remote
+Version: 2.9.0
+Architecture: iphoneos-arm
+Name: KJ Remote Control
+Depends: mobilesubstrate
+Description: 越狱端受控组件（网页控制版）：置顶「保持安静」窗口、远程触摸/按键/文字注入。本版不含截屏。
+Maintainer: kj
+Section: Tweaks
+Installed-Size: 55
+Filename: ./debs/KJRemote-2.9-rootful.deb
+Size: 56618
+MD5sum: 6b10bc07c88222966135ac70769a17b4
+SHA1: 0b3ab27d4ecaf3a93b97cdab08538c312423f10d
+SHA256: 183d64bb2430c47a51e4ec5c8c59efd95f40d567852b1c957f8f90a55d62d0ad
+
+Package: com.kj.remote
+Version: 3.0.0
+Architecture: iphoneos-arm64
+Name: KJ Remote Control
+Depends: mobilesubstrate
+Description: 越狱端受控组件（网页控制版）：置顶「保持安静」窗口、远程触摸/按键/文字注入。本版不含截屏。
+Maintainer: kj
+Section: Tweaks
+Installed-Size: 55
+Filename: ./debs/KJRemote-3.0-rootless.deb
+Size: 56634
+MD5sum: 30bdfc72b5c75e66bfd11d9fa9824852
+SHA1: 09c0e8ffcf64ee9874f9cf7015409b04b0773f8f
+SHA256: a09e2e39bf975ac86e0db3d1551d4faae827c8557712df94a504a42650d398d0
+
+Package: com.kj.remote
+Version: 3.0.0
+Architecture: iphoneos-arm
+Name: KJ Remote Control
+Depends: mobilesubstrate
+Description: 越狱端受控组件（网页控制版）：置顶「保持安静」窗口、远程触摸/按键/文字注入。本版不含截屏。
+Maintainer: kj
+Section: Tweaks
+Installed-Size: 55
+Filename: ./debs/KJRemote-3.0-rootful.deb
+Size: 56602
+MD5sum: 1fb155e8e3f340e481874ac6bb36c176
+SHA1: 2e28d1e9f37198371d10841e10aa91a53f5a831c
+SHA256: 2e83312610303ead1234990c5f5208c377404b1f56c7e9bee252168a46b2fe6f
+
+Package: com.kj.remote
+Version: 3.1.0
+Architecture: iphoneos-arm64
+Name: KJ Remote Control
+Depends: mobilesubstrate
+Description: 越狱端受控组件（网页控制版）：置顶「保持安静」窗口、远程触摸/按键/文字注入。本版不含截屏。
+Maintainer: kj
+Section: Tweaks
+Installed-Size: 55
+Filename: ./debs/KJRemote-3.1-rootless.deb
+Size: 57128
+MD5sum: bf5bbc10dbd20a83688341aedbbfc974
+SHA1: 607d7372fd5f8a5ddaa9fe79b681afa0f0974684
+SHA256: 4d879d4da34b8bd456b80893c47a65e890411232f2de6402fad0d757e3730a56
+
+Package: com.kj.remote
+Version: 3.1.0
+Architecture: iphoneos-arm
+Name: KJ Remote Control
+Depends: mobilesubstrate
+Description: 越狱端受控组件（网页控制版）：置顶「保持安静」窗口、远程触摸/按键/文字注入。本版不含截屏。
+Maintainer: kj
+Section: Tweaks
+Installed-Size: 55
+Filename: ./debs/KJRemote-3.1-rootful.deb
+Size: 57050
+MD5sum: d293dc909e65f79d8005f05600aa3e24
+SHA1: 0b80c93a4b3a8d87c1de25efad753ccf6a555e46
+SHA256: 200e0b412d18a153c02036dbadf466c73203abdf7455771cae856bc809cb2903
+
+Package: com.kj.remote
+Version: 3.2.0
+Architecture: iphoneos-arm64
+Name: KJ Remote Control
+Depends: mobilesubstrate
+Description: 越狱端受控组件（网页控制版）：置顶「保持安静」窗口、远程触摸/按键/文字注入。本版不含截屏。
+Maintainer: kj
+Section: Tweaks
+Installed-Size: 55
+Filename: ./debs/KJRemote-3.2-rootless.deb
+Size: 57242
+MD5sum: dd0a0822f66ed2528ba04219d31467d3
+SHA1: ae2933c82513fa8cc5801ac6832a5b8a000e7b42
+SHA256: b790427e7b4c582352e3818d7e62c411f93ee2cd8f42e327fb5c27a81cac7dcd
+
+Package: com.kj.remote
+Version: 3.2.0
+Architecture: iphoneos-arm
+Name: KJ Remote Control
+Depends: mobilesubstrate
+Description: 越狱端受控组件（网页控制版）：置顶「保持安静」窗口、远程触摸/按键/文字注入。本版不含截屏。
+Maintainer: kj
+Section: Tweaks
+Installed-Size: 55
+Filename: ./debs/KJRemote-3.2-rootful.deb
+Size: 57152
+MD5sum: 27024ac96e51171c5cde7da7ef45b89e
+SHA1: 07ab5326ee609f195f32847f957e9f5ea3eb09c4
+SHA256: 4471a5c4328d9f3e8d67f910d23b895513a9a4750231667924886f5ec1550e22
+
+Package: com.kj.remote
+Version: 3.3.0
+Architecture: iphoneos-arm64
+Name: KJ Remote Control
+Depends: mobilesubstrate
+Description: 越狱端受控组件（网页控制版）：置顶「保持安静」窗口、远程触摸/按键/文字注入。本版不含截屏。
+Maintainer: kj
+Section: Tweaks
+Installed-Size: 56
+Filename: ./debs/KJRemote-3.3-rootless.deb
+Size: 57732
+MD5sum: ab44d6ff4bdb127dd4e0c1b21adbc07e
+SHA1: bc5e58ba9c01536f42262dcc422eb6670ee261a6
+SHA256: dd79cd2424a0be17546bdcea02b8e1d76da7ec87078245b9bed5c84ca875c845
+
+Package: com.kj.remote
+Version: 3.3.0
+Architecture: iphoneos-arm
+Name: KJ Remote Control
+Depends: mobilesubstrate
+Description: 越狱端受控组件（网页控制版）：置顶「保持安静」窗口、远程触摸/按键/文字注入。本版不含截屏。
+Maintainer: kj
+Section: Tweaks
+Installed-Size: 56
+Filename: ./debs/KJRemote-3.3-rootful.deb
+Size: 57644
+MD5sum: 6245376698451db88dd1d92ef1cb572c
+SHA1: 5c6b92fec816438034e071b426152a5c27994e42
+SHA256: 381f1d22fb1fa2abe805c40bec10e3ba74f85b21246a0d72667bd476620c8bc6
+
+Package: com.kj.remote
+Version: 4.0.0
+Architecture: iphoneos-arm64
+Name: KJ Remote Control
+Depends: mobilesubstrate
+Description: 越狱端受控组件（网页控制版）：置顶「保持安静」窗口、远程触摸/按键/文字注入。本版不含截屏。
+Maintainer: kj
+Section: Tweaks
+Installed-Size: 67
+Filename: ./debs/KJRemote-4.0-rootless.deb
+Size: 69440
+MD5sum: 452856c1370e08a64f573962a540c093
+SHA1: f25c51f088aed1aff969d6da841238b9972f9666
+SHA256: 71b33d52be303e5090f6ccb9df354f78338558504d76735f74ce9325939c07af
+
+Package: com.kj.remote
+Version: 4.0.0
+Architecture: iphoneos-arm
+Name: KJ Remote Control
+Depends: mobilesubstrate
+Description: 越狱端受控组件（网页控制版）：置顶「保持安静」窗口、远程触摸/按键/文字注入。本版不含截屏。
+Maintainer: kj
+Section: Tweaks
+Installed-Size: 67
+Filename: ./debs/KJRemote-4.0-rootful.deb
+Size: 69334
+MD5sum: ec3d8399814e2b3dc565d9eb718804a3
+SHA1: 6d08b2eea2b7ff62d34a0cfe6fa66cae8ca1d40e
+SHA256: f33b5852907188ca62b1b5b1df3c1ac34edb9f04ceaa37c966955ec3c16aacd3
+
+Package: com.kj.remote
+Version: 4.1.0
+Architecture: iphoneos-arm64
+Name: KJ Remote Control
+Depends: mobilesubstrate
+Description: 越狱端受控组件（网页控制版）：置顶「保持安静」窗口、远程触摸/按键/文字注入。本版不含截屏。
+Maintainer: kj
+Section: Tweaks
+Installed-Size: 68
+Filename: ./debs/KJRemote-4.1-rootless.deb
+Size: 69924
+MD5sum: 8fc152e4ebaf95bd986bbe2df9f728e1
+SHA1: 0ced2ff592e856764bec286af7a20bc3010fd6a9
+SHA256: 0f6abd021cd79de2ca9623396fde5eab9e2c78c61d21627f18bcebba63ada62a
+
+Package: com.kj.remote
+Version: 4.1.0
+Architecture: iphoneos-arm
+Name: KJ Remote Control
+Depends: mobilesubstrate
+Description: 越狱端受控组件（网页控制版）：置顶「保持安静」窗口、远程触摸/按键/文字注入。本版不含截屏。
+Maintainer: kj
+Section: Tweaks
+Installed-Size: 68
+Filename: ./debs/KJRemote-4.1-rootful.deb
+Size: 69786
+MD5sum: f5cffed4030559011e57de11d4a5246e
+SHA1: c99c71fe04548a3a144e163a63e05ed5f5ac3b3a
+SHA256: 94b04913f361a275a324fcc2de3af8a0ecf3cdf7737fcaf0463668c62959a0ba
+
+Package: com.kj.remote
+Version: 4.2.0
+Architecture: iphoneos-arm64
+Name: KJ Remote Control
+Depends: mobilesubstrate
+Description: 越狱端受控组件（网页控制版）：置顶「保持安静」窗口、远程触摸/按键/文字注入。本版不含截屏。
+Maintainer: kj
+Section: Tweaks
+Installed-Size: 70
+Filename: ./debs/KJRemote-4.2-rootless.deb
+Size: 72348
+MD5sum: 54305cde932396e885fa4ef99fa1a8a7
+SHA1: aa32c773cd301a47b09ed435ba9d5b2fe5c8ff59
+SHA256: 2512b61587832ff25095b63338b9285ee34edeea1878faf338fb6c4f5a63d99a
+
+Package: com.kj.remote
+Version: 4.2.0
+Architecture: iphoneos-arm
+Name: KJ Remote Control
+Depends: mobilesubstrate
+Description: 越狱端受控组件（网页控制版）：置顶「保持安静」窗口、远程触摸/按键/文字注入。本版不含截屏。
+Maintainer: kj
+Section: Tweaks
+Installed-Size: 70
+Filename: ./debs/KJRemote-4.2-rootful.deb
+Size: 72326
+MD5sum: 49c55f13ad759633983bf1e942314175
+SHA1: 19bb339710a480c073b99c9b8d4240491cc5c877
+SHA256: 6f1fb5cf097148b773bed79346f0b203992c632f6cf438efc6ddd38d0c0a4ac2
+
+Package: com.kj.remote
+Version: 5.0.0
+Architecture: iphoneos-arm64
+Name: KJ Remote Control
+Depends: mobilesubstrate
+Description: 越狱端受控组件（网页控制版）：置顶「保持安静」窗口、远程触摸/按键/文字注入。本版不含截屏。
+Maintainer: kj
+Section: Tweaks
+Installed-Size: 76
+Filename: ./debs/KJRemote-5.0-rootless.deb
+Size: 77966
+MD5sum: 54d7010bdef4f6d38453c20ef072ecaa
+SHA1: 2a7978921333a0cff8000527e3eed2537f509095
+SHA256: 97f610601b5324c4e32affa351887c3977b13ae65627e0871d368e41ab839503
+
+Package: com.kj.remote
+Version: 5.0.0
+Architecture: iphoneos-arm
+Name: KJ Remote Control
+Depends: mobilesubstrate
+Description: 越狱端受控组件（网页控制版）：置顶「保持安静」窗口、远程触摸/按键/文字注入。本版不含截屏。
+Maintainer: kj
+Section: Tweaks
+Installed-Size: 76
+Filename: ./debs/KJRemote-5.0-rootful.deb
+Size: 77854
+MD5sum: d159ab9d39990763aa32a33996d4908d
+SHA1: 06ccb76de89aad3a7c5105dac7554eb7a48c74dc
+SHA256: 4ee7dbde2cac1ce2e5474a9fcb285d2d4b7a1e7e32fd5bb6fc1f93f3b28579ee
+
+Package: com.kj.remote
+Version: 5.1.0
+Architecture: iphoneos-arm64
+Name: KJ Remote Control
+Depends: mobilesubstrate
+Description: 越狱端受控组件（网页控制版）：置顶「保持安静」窗口、远程触摸/按键/文字注入。本版不含截屏。
+Maintainer: kj
+Section: Tweaks
+Installed-Size: 76
+Filename: ./debs/KJRemote-5.1-rootless.deb
+Size: 78196
+MD5sum: 21aa8673807581ea9fee0162971defdb
+SHA1: 87802c73b72ee7778ed90b30b8d702b926a2b563
+SHA256: 6f9ad317ee5246e310caa215c3a4dfc1e2d1735c2f5d070b1f98a049dea53234
+
+Package: com.kj.remote
+Version: 5.1.0
+Architecture: iphoneos-arm
+Name: KJ Remote Control
+Depends: mobilesubstrate
+Description: 越狱端受控组件（网页控制版）：置顶「保持安静」窗口、远程触摸/按键/文字注入。本版不含截屏。
+Maintainer: kj
+Section: Tweaks
+Installed-Size: 76
+Filename: ./debs/KJRemote-5.1-rootful.deb
+Size: 78056
+MD5sum: 88f78733ff0b0368f2a30b6c1a2a9ff4
+SHA1: 8b181d0d38d05c96b085259d1013e567a844b759
+SHA256: 278a76e26181c5c9f2b7e84782a70b0d07011a878d20986a7fbdb3c7448c40f5
+
+Package: com.kj.remote
+Version: 5.2.0
+Architecture: iphoneos-arm64
+Name: KJ Remote Control
+Depends: mobilesubstrate
+Description: 越狱端受控组件（网页控制版）：置顶「保持安静」窗口、远程触摸/按键/文字注入。本版不含截屏。
+Maintainer: kj
+Section: Tweaks
+Installed-Size: 76
+Filename: ./debs/KJRemote-5.2-rootless.deb
+Size: 78750
+MD5sum: 4767f3f34f505eef665536907a357f58
+SHA1: 13571cebb94b5239a780ecd7831d328ade3a918b
+SHA256: 4cef3b04ebe74ebb97b050941b43b6a74cabb917c6635451b8d75b607dcd7e7c
+
+Package: com.kj.remote
+Version: 5.2.0
+Architecture: iphoneos-arm
+Name: KJ Remote Control
+Depends: mobilesubstrate
+Description: 越狱端受控组件（网页控制版）：置顶「保持安静」窗口、远程触摸/按键/文字注入。本版不含截屏。
+Maintainer: kj
+Section: Tweaks
+Installed-Size: 76
+Filename: ./debs/KJRemote-5.2-rootful.deb
+Size: 78608
+MD5sum: c43d904c9cc8d86db8cb3dd8906f942c
+SHA1: d80c532659368a7b31ed98773e3c7a728577adf6
+SHA256: 089ba1b023a0948b653675d7d6f267bf41faea5c0283f1ba76508e9440832d6c
+
+Package: com.kj.remote
+Version: 5.3.0
+Architecture: iphoneos-arm64
+Name: KJ Remote Control
+Depends: mobilesubstrate
+Description: 越狱端受控组件（网页控制版）：置顶「保持安静」窗口、远程触摸/按键/文字注入。本版不含截屏。
+Maintainer: kj
+Section: Tweaks
+Installed-Size: 77
+Filename: ./debs/KJRemote-5.3-rootless.deb
+Size: 78864
+MD5sum: 421cb53fe017343d0482703999001d42
+SHA1: 6972e7bc533203f62569caf289363f2284227110
+SHA256: 33043933b67f0eb7fce132fa82d20b16bb2b1ad7a1c6cf716bcf7689a701443b
+
+Package: com.kj.remote
+Version: 5.3.0
+Architecture: iphoneos-arm
+Name: KJ Remote Control
+Depends: mobilesubstrate
+Description: 越狱端受控组件（网页控制版）：置顶「保持安静」窗口、远程触摸/按键/文字注入。本版不含截屏。
+Maintainer: kj
+Section: Tweaks
+Installed-Size: 76
+Filename: ./debs/KJRemote-5.3-rootful.deb
+Size: 78786
+MD5sum: dbbcd7a79ba0b85601f8a0c7d7234ad5
+SHA1: 8f96eef3d060202134d28b5f97d1f9ab89bbf16d
+SHA256: c91be1d61f5603e49dfb1a0e9898315459f06098eba366bb6c8871afdc70ca09
+
+Package: com.kj.remote
+Version: 5.4.0
+Architecture: iphoneos-arm64
+Name: KJ Remote Control
+Depends: mobilesubstrate
+Description: 越狱端受控组件（网页控制版）：置顶「保持安静」窗口、远程触摸/按键/文字注入。本版不含截屏。
+Maintainer: kj
+Section: Tweaks
+Installed-Size: 78
+Filename: ./debs/KJRemote-5.4-rootless.deb
+Size: 80370
+MD5sum: e14a2d920705e4106e2a229f0c47aefa
+SHA1: e5b5fa4d10b2076fec6f4201285b51997da27170
+SHA256: 825345933ac5dd63b408ac898f21a4137ba4d9421130dfd22d084dced4d27c31
+
+Package: com.kj.remote
+Version: 5.4.0
+Architecture: iphoneos-arm
+Name: KJ Remote Control
+Depends: mobilesubstrate
+Description: 越狱端受控组件（网页控制版）：置顶「保持安静」窗口、远程触摸/按键/文字注入。本版不含截屏。
+Maintainer: kj
+Section: Tweaks
+Installed-Size: 78
+Filename: ./debs/KJRemote-5.4-rootful.deb
+Size: 80304
+MD5sum: 1dda1755369b98e373b4b5ba2a3bf004
+SHA1: 9005cc9e32ab206fd8ff12009cf5b9a05dd4deab
+SHA256: 2fecd96fa34ac13bb6160dd422ebfc55765fb6a29f74ac58e30193b51a9d2220
+
+Package: com.kj.remote
+Version: 5.5.0
+Architecture: iphoneos-arm64
+Name: KJ Remote Control
+Depends: mobilesubstrate
+Description: 越狱端受控组件（网页控制版）：置顶「保持安静」窗口、远程触摸/按键/文字注入。本版不含截屏。
+Maintainer: kj
+Section: Tweaks
+Installed-Size: 82
+Filename: ./debs/KJRemote-5.5-rootless.deb
+Size: 84242
+MD5sum: 665b9f5b3bb943683b622f8180da8a09
+SHA1: 45646e41d5718e32aff58f61abb360e8fc346b58
+SHA256: 7b27d0bebb410294af8cfbb04163f9a4e4bd7a98713a1c3419f752a3c24f7743
+
+Package: com.kj.remote
+Version: 5.5.0
+Architecture: iphoneos-arm
+Name: KJ Remote Control
+Depends: mobilesubstrate
+Description: 越狱端受控组件（网页控制版）：置顶「保持安静」窗口、远程触摸/按键/文字注入。本版不含截屏。
+Maintainer: kj
+Section: Tweaks
+Installed-Size: 82
+Filename: ./debs/KJRemote-5.5-rootful.deb
+Size: 84166
+MD5sum: 7ce6508c12fc497c18665741372e57e8
+SHA1: 36454671c789a66671d5cf8b84231f20f77eca6d
+SHA256: 0c5214b245b673563f522acf5d7e841a1146fec35ab660deed87ebec8dbd5352
+
+Package: com.kj.remote
+Version: 5.6.0
+Architecture: iphoneos-arm64
+Name: KJ Remote Control
+Depends: mobilesubstrate
+Description: 越狱端受控组件（网页控制版）：置顶「保持安静」窗口、远程触摸/按键/文字注入。本版不含截屏。
+Maintainer: kj
+Section: Tweaks
+Installed-Size: 82
+Filename: ./debs/KJRemote-5.6-rootless.deb
+Size: 84234
+MD5sum: 894453fce012d45554349f625c28ffa0
+SHA1: 73df2f6fa78ce8dcb29ecca229bc419856bc9de3
+SHA256: 10717807b6252920a8d240fc4baf67abf33de9fee6b15dd899865f1d56b41c48
+
+Package: com.kj.remote
+Version: 5.6.0
+Architecture: iphoneos-arm
+Name: KJ Remote Control
+Depends: mobilesubstrate
+Description: 越狱端受控组件（网页控制版）：置顶「保持安静」窗口、远程触摸/按键/文字注入。本版不含截屏。
+Maintainer: kj
+Section: Tweaks
+Installed-Size: 82
+Filename: ./debs/KJRemote-5.6-rootful.deb
+Size: 84172
+MD5sum: 9a0084fab658d6fa654dba95072b5b1b
+SHA1: bba4b3cc9c04554d57dd32490a89bf2b70c8b9b4
+SHA256: a3db6d97bc65e76070ef0acf370ac5f24c21e3ca101f27e2af9670505e9c87f5
+
+Package: com.kj.remote
+Version: 5.7.0
+Architecture: iphoneos-arm64
+Name: KJ Remote Control
+Depends: mobilesubstrate
+Description: 越狱端受控组件（网页控制版）：置顶「保持安静」窗口、远程触摸/按键/文字注入。本版不含截屏。
+Maintainer: kj
+Section: Tweaks
+Installed-Size: 83
+Filename: ./debs/KJRemote-5.7-rootless.deb
+Size: 85184
+MD5sum: 9e185dd006c675ee5483b9b6082652d1
+SHA1: 383eafb1721a9f870fe0841ba5284147a13245ac
+SHA256: 7ff5368af2db1a07ed449b95c3559c217afeda87271a68932575c3cddc11642e
+
+Package: com.kj.remote
+Version: 5.7.0
+Architecture: iphoneos-arm
+Name: KJ Remote Control
+Depends: mobilesubstrate
+Description: 越狱端受控组件（网页控制版）：置顶「保持安静」窗口、远程触摸/按键/文字注入。本版不含截屏。
+Maintainer: kj
+Section: Tweaks
+Installed-Size: 83
+Filename: ./debs/KJRemote-5.7-rootful.deb
+Size: 85002
+MD5sum: ac8f24ec97c4b31dbed517c637e75c1d
+SHA1: aaef99082418d6c8bb4143ef63107743eb2979e9
+SHA256: fbbb221a6a30a8d70d09897211927141b006128ff5b5a9d16bf8bb0cde329d21
+
+Package: com.kj.remote
+Version: 5.8.0
+Architecture: iphoneos-arm64
+Name: KJ Remote Control
+Depends: mobilesubstrate
+Description: 越狱端受控组件（网页控制版）：置顶「保持安静」窗口、远程触摸/按键/文字注入。本版不含截屏。
+Maintainer: kj
+Section: Tweaks
+Installed-Size: 83
+Filename: ./debs/KJRemote-5.8-rootless.deb
+Size: 85092
+MD5sum: 3d7cb4a0d11547e495d9d633c1e18e99
+SHA1: c0967a67bab1ff0d8a67ca9e26dc7af756232597
+SHA256: 07124f0ced7570f13c7efd677c8d9fd58d41853825bff226c4ff1ae0c957fcad
+
+Package: com.kj.remote
+Version: 5.8.0
+Architecture: iphoneos-arm
+Name: KJ Remote Control
+Depends: mobilesubstrate
+Description: 越狱端受控组件（网页控制版）：置顶「保持安静」窗口、远程触摸/按键/文字注入。本版不含截屏。
+Maintainer: kj
+Section: Tweaks
+Installed-Size: 83
+Filename: ./debs/KJRemote-5.8-rootful.deb
+Size: 85002
+MD5sum: dcc71a9cdbeab75e223af9985a254927
+SHA1: 0816d29e84d61801cc160a181cd11acab3a1ea7c
+SHA256: 4c88479a09b86b3c0dd8280ab61d48eadc7c362866560155c53d7ede7b0d68fb
+
+Package: com.kj.remote
+Version: 5.9.0
+Architecture: iphoneos-arm64
+Name: KJ Remote Control
+Depends: mobilesubstrate
+Description: 越狱端受控组件（网页控制版）：置顶「保持安静」窗口、远程触摸/按键/文字注入。本版不含截屏。
+Maintainer: kj
+Section: Tweaks
+Installed-Size: 83
+Filename: ./debs/KJRemote-5.9-rootless.deb
+Size: 85516
+MD5sum: f88af1d172da4561fd5efcf823bbac7f
+SHA1: 7d30cbe39233f3bf4cdf9e3ad9ef17723b88f3fc
+SHA256: 87c7c696c01799c6f6c97419bec1d77b54d1136378f51f41c02edce6f30c6526
+
+Package: com.kj.remote
+Version: 5.9.0
+Architecture: iphoneos-arm
+Name: KJ Remote Control
+Depends: mobilesubstrate
+Description: 越狱端受控组件（网页控制版）：置顶「保持安静」窗口、远程触摸/按键/文字注入。本版不含截屏。
+Maintainer: kj
+Section: Tweaks
+Installed-Size: 83
+Filename: ./debs/KJRemote-5.9-rootful.deb
+Size: 85488
+MD5sum: 3c0c26834ed1e8112e0439610e88f63e
+SHA1: ab1f1746a0d42d9d47ff98993a90940b976fc794
+SHA256: 0034abebe939dbb908f80ba45e810fa9d6a7e05c1dec7192a65d8d7ffbad83c4
+
+Package: com.kj.remote
+Version: 5.10.0
+Architecture: iphoneos-arm64
+Name: KJ Remote Control
+Depends: mobilesubstrate
+Description: 越狱端受控组件（网页控制版）：置顶「保持安静」窗口、远程触摸/按键/文字注入。本版不含截屏。
+Maintainer: kj
+Section: Tweaks
+Installed-Size: 83
+Filename: ./debs/KJRemote-5.10-rootless.deb
+Size: 85774
+MD5sum: 5a99acd3c2ee5513312dbef399faa1f3
+SHA1: 2dcd6db46c541d0bd25fa7ed0626cb15fbc76c54
+SHA256: 433dc297a8ac76d2a9ead5eb0abc7d232e693d5e4ec394b2122af4fb48f935ab
+
+Package: com.kj.remote
+Version: 5.10.0
+Architecture: iphoneos-arm
+Name: KJ Remote Control
+Depends: mobilesubstrate
+Description: 越狱端受控组件（网页控制版）：置顶「保持安静」窗口、远程触摸/按键/文字注入。本版不含截屏。
+Maintainer: kj
+Section: Tweaks
+Installed-Size: 83
+Filename: ./debs/KJRemote-5.10-rootful.deb
+Size: 85640
+MD5sum: 4357e0e9ccb8a9f8fb6b7d6b1d6c7e3c
+SHA1: ae7a5f863a3d2ed362c0c7c98da39c4b1c1dc01a
+SHA256: 766552bbab6b6cb4ca4d9dae61099a81137854716d4901ae3d55b672fe3aaffb
+
+Package: com.kj.remote
+Version: 6.0.0
+Architecture: iphoneos-arm64
+Name: KJ Remote Control
+Depends: mobilesubstrate
+Description: 越狱端受控组件（网页控制版）：置顶「保持安静」窗口、远程触摸/按键/文字注入。本版不含截屏。
+Maintainer: kj
+Section: Tweaks
+Installed-Size: 86
+Filename: ./debs/KJRemote-6.0-rootless.deb
+Size: 88190
+MD5sum: c896123f9ea62699d7410bb17a1b72b0
+SHA1: 0017dbb92263d948bc1a525dd4cd49c04a0448c5
+SHA256: 499f4d5e5a303ce8e0aa8064b3e5381aae76fcdaf1eb8fe3e8d4f28a63d9671f
+
+Package: com.kj.remote
+Version: 6.0.0
+Architecture: iphoneos-arm
+Name: KJ Remote Control
+Depends: mobilesubstrate
+Description: 越狱端受控组件（网页控制版）：置顶「保持安静」窗口、远程触摸/按键/文字注入。本版不含截屏。
+Maintainer: kj
+Section: Tweaks
+Installed-Size: 86
+Filename: ./debs/KJRemote-6.0-rootful.deb
+Size: 88132
+MD5sum: 26be7171d79b82a0f4d7c0916a4c83f2
+SHA1: 69d17aa5c1e13099b36c41c3f954759ba60f65ba
+SHA256: 737930021bb005992c31982aa162b7f4d659ccd4b51884a43b069246cd1d7a54
+
+Package: com.kj.remote
+Version: 6.2.0
+Architecture: iphoneos-arm64
+Name: KJ Remote Control
+Depends: mobilesubstrate
+Description: 越狱端受控组件（网页控制版）。6.2.0 为回滚版：移除 6.1 的远程访问与令牌鉴权，功能与 6.0 一致，保留浮窗、掉落文字、媒体、保持安静。
+Maintainer: kj
+Section: Tweaks
+Installed-Size: 86
+Filename: ./debs/KJRemote-6.2-rootless.deb
+Size: 88168
+MD5sum: 8247b15d37545baed0213f517c06d0fd
+SHA1: ac18c881500cfe18b999ac8523e4fd5b70aecb44
+SHA256: 0773a466c946b77020525a59f92943032588d43cd3ef8788593877880e281d78
+
+Package: com.kj.remote
+Version: 6.2.0
+Architecture: iphoneos-arm
+Name: KJ Remote Control
+Depends: mobilesubstrate
+Description: 越狱端受控组件（网页控制版）。6.2.0 为回滚版：移除 6.1 的远程访问与令牌鉴权，功能与 6.0 一致，保留浮窗、掉落文字、媒体、保持安静。
+Maintainer: kj
+Section: Tweaks
+Installed-Size: 86
+Filename: ./debs/KJRemote-6.2-rootful.deb
+Size: 88168
+MD5sum: d9b68e2a9bbb75c0865a5918a54d1fd0
+SHA1: 9dbfc8478601fb78d7cba9554b646380ead25cf2
+SHA256: 80613909c0910aa50736e51763cef53a8f8a2fbe1bddb35795ebf6ab44ff3fa3
+
+Package: com.kj.remote
+Version: 6.3.0
+Architecture: iphoneos-arm64
+Name: KJ Remote Control
+Depends: mobilesubstrate
+Description: 越狱端受控组件（网页控制版）。6.3.0 在 6.2 基础上新增：浮窗显示期间拦截 Siri（嘿Siri、侧键长按都不响应），浮窗关闭即恢复。
+Maintainer: kj
+Section: Tweaks
+Installed-Size: 86
+Filename: ./debs/KJRemote-6.3-rootless.deb
+Size: 89060
+MD5sum: c33d55708cb8bf6b6b1f8cabf1dd6259
+SHA1: 54b9067e2cab7e30f9f9f89657dced0174c78cf7
+SHA256: c13873a9c10c4d214fe7f19d014e5bca25abbb020eec2f7f33d71abbe30c07cf
+
+Package: com.kj.remote
+Version: 6.3.0
+Architecture: iphoneos-arm
+Name: KJ Remote Control
+Depends: mobilesubstrate
+Description: 越狱端受控组件（网页控制版）。6.3.0 在 6.2 基础上新增：浮窗显示期间拦截 Siri（嘿Siri、侧键长按都不响应），浮窗关闭即恢复。
+Maintainer: kj
+Section: Tweaks
+Installed-Size: 86
+Filename: ./debs/KJRemote-6.3-rootful.deb
+Size: 89004
+MD5sum: e1b25bdd83b26a8a40bcac83cd8378ea
+SHA1: c579522f9426a9b61704f3145d5d449ca3f804cf
+SHA256: eebd96eae0a221b97fe4cae6be338e51586cca37fba78e8a23af7105b06bd457
+
+Package: com.kj.remote
+Version: 6.4.0
+Architecture: iphoneos-arm64
+Name: KJ Remote Control
+Depends: mobilesubstrate
+Description: 越狱端受控组件（网页控制版）。6.4.0：浮窗或「保持安静」任一开启时拦截 Siri（嘿Siri、侧键长按不响应），两者都关闭即恢复。
+Maintainer: kj
+Section: Tweaks
+Installed-Size: 87
+Filename: ./debs/KJRemote-6.4-rootless.deb
+Size: 89448
+MD5sum: 0d71ec22a68a8a40b607b8ab9ba53b95
+SHA1: 6a3701789f254a25b1de7c6f39716a2f2c872de7
+SHA256: b42d922e5edead0cac6eb2ac95f2c50821b8c4e320f2ff27e549f233e34c9296
+
+Package: com.kj.remote
+Version: 6.4.0
+Architecture: iphoneos-arm
+Name: KJ Remote Control
+Depends: mobilesubstrate
+Description: 越狱端受控组件（网页控制版）。6.4.0：浮窗或「保持安静」任一开启时拦截 Siri（嘿Siri、侧键长按不响应），两者都关闭即恢复。
+Maintainer: kj
+Section: Tweaks
+Installed-Size: 87
+Filename: ./debs/KJRemote-6.4-rootful.deb
+Size: 89490
+MD5sum: 4fb7b906a78af66c2abb81d8f5b33bab
+SHA1: eee1b51d7f49d6d6cb98603021a7a805b5fa4e1b
+SHA256: 0ca425ec38541a0c2383f7bbd0826be815778fef692c503ab8200101ff616815
+
+Package: com.kj.wan
+Version: 2.0.0
+Architecture: iphoneos-arm64
+Name: KJ Web Remote
+Depends: mobilesubstrate
+Description: 网页版远程控制：实时屏幕画面 + 点击/滑动注入 + 保持安静提示 + 亮度/打开App/剪贴板，支持局域网与公网中转。
+Maintainer: kj
+Section: Tweaks
+Installed-Size: 34
+Filename: ./debs/KJWan-2.0-rootless.deb
+Size: 35780
+MD5sum: b9311c7b367ad52725b45d1f55b07246
+SHA1: f8bcfd85296173049e1e9c461911c5a970167eac
+SHA256: 69f9d3a49a57544a3bb158af1e0fe38c04b4daf30573ee2bbfe0a590bfab8f0c
+
+Package: com.kj.wan
+Version: 2.0.0
+Architecture: iphoneos-arm
+Name: KJ Web Remote
+Depends: mobilesubstrate
+Description: 网页版远程控制：实时屏幕画面 + 点击/滑动注入 + 保持安静提示 + 亮度/打开App/剪贴板，支持局域网与公网中转。
+Maintainer: kj
+Section: Tweaks
+Installed-Size: 34
+Filename: ./debs/KJWan-2.0-rootful.deb
+Size: 35670
+MD5sum: 1a85818acf6c59a4bb4a7540dfcac1f4
+SHA1: 92a7c165272e196611db4e2d167dc573f4aaafdb
+SHA256: d94961aa52134d40dfad0ececf6964d16e6c36e42becfdf9cfd4ad76e93802e2
+
+Package: com.kj.wan
+Version: 2.1.0
+Architecture: iphoneos-arm64
+Name: KJ Web Remote
+Depends: mobilesubstrate
+Description: 网页版远程控制：屏幕画面 + 点击滑动注入 + 真锁屏 + 保持安静 + 亮度（已节流）/打开App/剪贴板，支持局域网与公网中转。
+Maintainer: kj
+Section: Tweaks
+Installed-Size: 36
+Filename: ./debs/KJWan-2.1-rootless.deb
+Size: 37070
+MD5sum: 92017024a46f3822db82d87d8e8ac6e7
+SHA1: b88cb39188be851cb8d6d84bc16a0605c60839d7
+SHA256: 3fd44adb35947ed63542c440e0b467d5f55015575596d73b1fc33cd81e8465c9
+
+Package: com.kj.wan
+Version: 2.1.0
+Architecture: iphoneos-arm
+Name: KJ Web Remote
+Depends: mobilesubstrate
+Description: 网页版远程控制：屏幕画面 + 点击滑动注入 + 真锁屏 + 保持安静 + 亮度（已节流）/打开App/剪贴板，支持局域网与公网中转。
+Maintainer: kj
+Section: Tweaks
+Installed-Size: 36
+Filename: ./debs/KJWan-2.1-rootful.deb
+Size: 36996
+MD5sum: 5b3be8c3c9afdd728d7e6d70ef384d11
+SHA1: 0ec8b97f64d28e2064e2b407cedee56c0d4f4445
+SHA256: a5c7adfe6f456868807420dec3f6e853c8040bd891a9d2350dfffce8271e9ace
+
+Package: com.kj.wan
+Version: 2.2.0
+Architecture: iphoneos-arm64
+Name: KJ Web Remote
+Depends: mobilesubstrate
+Description: 网页版远程控制：屏幕画面（默认关闭，带内存护栏）+ 点击滑动注入 + 锁屏 + 保持安静 + 亮度。修复反复调亮度导致内存暴涨注销。
+Maintainer: kj
+Section: Tweaks
+Installed-Size: 38
+Filename: ./debs/KJWan-2.2-rootless.deb
+Size: 38952
+MD5sum: b55139007bd91ba4bfcbd0a827ecfa46
+SHA1: 29873d08eb0c3c221bf57c90198afd9cca1c8653
+SHA256: 8791b2dd42840ed2c200a90da8086330c26540554d1822b1fcb770ec1ca26a19
+
+Package: com.kj.wan
+Version: 2.2.0
+Architecture: iphoneos-arm
+Name: KJ Web Remote
+Depends: mobilesubstrate
+Description: 网页版远程控制：屏幕画面（默认关闭，带内存护栏）+ 点击滑动注入 + 锁屏 + 保持安静 + 亮度。修复反复调亮度导致内存暴涨注销。
+Maintainer: kj
+Section: Tweaks
+Installed-Size: 37
+Filename: ./debs/KJWan-2.2-rootful.deb
+Size: 38900
+MD5sum: 4d23ba0c26037962c1ffe0628e6a6c69
+SHA1: 29dbefc4fb962676d122ebfff2db9434a15c9e79
+SHA256: 7b45075ca1fb282c4550280887b20c80bf1f8c06b7c7641be94882e84daf8c47
+
+Package: com.kj.wan
+Version: 3.0.0
+Architecture: iphoneos-arm64
+Name: KJ Web Remote
+Depends: mobilesubstrate
+Description: 网页版远程控制（ReplayKit 屏幕共享版）：App 里点「开始屏幕共享」→ 系统确认 → 网页看画面并点击操作，附带中转跨网、锁屏、保持安静、亮度。
+Maintainer: kj
+Section: Tweaks
+Installed-Size: 52
+Filename: ./debs/KJWan-3.0-rootless.deb
+Size: 53968
+MD5sum: ac91968615984b6abc65f4855a446677
+SHA1: 4c473a5208c9db2e719b4c75106abab4bf31832a
+SHA256: 534bc07f15cfc78ecee9d737b3a655ec4c4fac6893a7e44322838c11f3d80a68
+
+Package: com.kj.wan
+Version: 3.0.0
+Architecture: iphoneos-arm
+Name: KJ Web Remote
+Depends: mobilesubstrate
+Description: 网页版远程控制（ReplayKit 屏幕共享版）：App 里点「开始屏幕共享」→ 系统确认 → 网页看画面并点击操作，附带中转跨网、锁屏、保持安静、亮度。
+Maintainer: kj
+Section: Tweaks
+Installed-Size: 52
+Filename: ./debs/KJWan-3.0-rootful.deb
+Size: 53920
+MD5sum: 73c4780a590ceb8e7533e4fb31257611
+SHA1: 0984ea82b10205a01fd146ad45f51005467984dc
+SHA256: d1ba2c02fa69a4ea92a17ab574196c291eae7b075d633653604454caa42e7115
+
+Package: com.ogu.valueball
+Version: 0.2.0
+Architecture: iphoneos-arm64
+Name: 改值球
+Depends: mobilesubstrate
+Description: 悬浮球内存改值工具，支持按 App 勾选启用，int32 精确搜索与修改。
+Maintainer: ogu
+Section: Tweaks
+Installed-Size: 20
+Filename: ./debs/ValueBall-0.2-rootless.deb
+Size: 21434
+MD5sum: 7c39505020ba584e9e12ea96a5765463
+SHA1: 1662810eaddf893951a6996974289f112863c4cf
+SHA256: 19ab77d29d724ffcc52cfc1b29154ea7c31c6f7225ad098a18269ebaf5243f18
+
+Package: com.ogu.valueball
+Version: 0.2.0
+Architecture: iphoneos-arm
+Name: 改值球
+Depends: mobilesubstrate
+Description: 悬浮球内存改值工具，支持按 App 勾选启用，int32 精确搜索与修改。
+Maintainer: ogu
+Section: Tweaks
+Installed-Size: 20
+Filename: ./debs/ValueBall-0.2-rootful.deb
+Size: 21270
+MD5sum: d6933e37947763cd3d5c7ab7449ce703
+SHA1: 78df747292332a0bcf9584437efa694a739cac4e
+SHA256: 0ca773f48b8d0528369f18c3a9423ab2054587def8b3103395559b40752a01a8
+
+Package: com.ogu.valueball
+Version: 0.3.0
+Architecture: iphoneos-arm64
+Name: 改值球
+Depends: mobilesubstrate
+Description: 悬浮球内存改值工具，支持按 App 勾选启用，int32 精确搜索与修改。
+Maintainer: ogu
+Section: Tweaks
+Installed-Size: 22
+Filename: ./debs/ValueBall-0.3-rootless.deb
+Size: 22964
+MD5sum: fb7a86cd8d476d53f2ae724ed238c997
+SHA1: 205a08b752c578388d8a4c87d2864c22f8d622fd
+SHA256: b9725f6692f59df3ae5eefbaebb6602de1df9efe272ec0228af5e5c1e9f78f35
+
+Package: com.ogu.valueball
+Version: 0.3.0
+Architecture: iphoneos-arm
+Name: 改值球
+Depends: mobilesubstrate
+Description: 悬浮球内存改值工具，支持按 App 勾选启用，int32 精确搜索与修改。
+Maintainer: ogu
+Section: Tweaks
+Installed-Size: 22
+Filename: ./debs/ValueBall-0.3-rootful.deb
+Size: 22902
+MD5sum: ff2ce6c70622e4450e11f4a94b5f12ba
+SHA1: cffffbc1bc22357fa775aa06eab4da1ead611891
+SHA256: f95d0a4cddaa26169f8c62385852129eadfa37960112b9e135cd08276cb23729
+
+Package: com.ogu.valueball
+Version: 0.4.0
+Architecture: iphoneos-arm64
+Name: 改值球
+Depends: mobilesubstrate
+Description: 悬浮球内存改值工具，支持按 App 勾选启用，int32 精确搜索与修改。
+Maintainer: ogu
+Section: Tweaks
+Installed-Size: 22
+Filename: ./debs/ValueBall-0.4-rootless.deb
+Size: 23476
+MD5sum: 3798801fc5b614f3e746d51c8129c802
+SHA1: 0e93db947517e6382aca9932daf5cd698a3ba0dc
+SHA256: d48c8168e8599c06c5e9e84a2f80771473ce94cf9d3af2e4bf3225e6bef81579
+
+Package: com.ogu.valueball
+Version: 0.4.0
+Architecture: iphoneos-arm
+Name: 改值球
+Depends: mobilesubstrate
+Description: 悬浮球内存改值工具，支持按 App 勾选启用，int32 精确搜索与修改。
+Maintainer: ogu
+Section: Tweaks
+Installed-Size: 22
+Filename: ./debs/ValueBall-0.4-rootful.deb
+Size: 23358
+MD5sum: dade281e69ec68fbec19401b1fbe999c
+SHA1: 372e35759799de035b82b1ac11519ddf4b82d642
+SHA256: ca6aaaa0881ed1845f05a2444db703e01aac10593d0223f67cf5aad123135bcf
+
+Package: com.ogu.valueball
+Version: 0.5.0
+Architecture: iphoneos-arm64
+Name: 改值球
+Depends: mobilesubstrate
+Description: 悬浮球内存改值工具，支持按 App 勾选启用，int32 精确搜索与修改。
+Maintainer: ogu
+Section: Tweaks
+Installed-Size: 22
+Filename: ./debs/ValueBall-0.5-rootless.deb
+Size: 22630
+MD5sum: 371f03102684e43269a2d97113eb9587
+SHA1: 90cbadb5acda38bdab59473e09f71a4d6788e739
+SHA256: 773642c1aabe3b2dc673380dc9d42f49d21b4ac0903055ec94f19d5c82c24deb
+
+Package: com.ogu.valueball
+Version: 0.5.0
+Architecture: iphoneos-arm
+Name: 改值球
+Depends: mobilesubstrate
+Description: 悬浮球内存改值工具，支持按 App 勾选启用，int32 精确搜索与修改。
+Maintainer: ogu
+Section: Tweaks
+Installed-Size: 22
+Filename: ./debs/ValueBall-0.5-rootful.deb
+Size: 22572
+MD5sum: 4970e10e14618f6883c69ee27d0341f8
+SHA1: cfd020b8567da10dd0fa03d1f610cd95b40c5ccf
+SHA256: 43714b05f32a91d0a962cad78a4bb43f1807bb86d0b71b0373fbad6d1587b16f
+
+Package: com.ogu.valueball
+Version: 0.6.0
+Architecture: iphoneos-arm64
+Name: 改值球
+Depends: mobilesubstrate
+Description: 悬浮球内存改值工具，支持按 App 勾选启用，int32 精确搜索与修改。
+Maintainer: ogu
+Section: Tweaks
+Installed-Size: 23
+Filename: ./debs/ValueBall-0.6-rootless.deb
+Size: 23676
+MD5sum: a2743197c3d1fe37782063b71d115d57
+SHA1: 8de081c3eb4a41fd1cbed0d8fbc44b3d5e457566
+SHA256: f04fa282b46b39101cc0d7175465ebea92dcc698eecaf2a3760ab0966b0dd876
+
+Package: com.ogu.valueball
+Version: 0.6.0
+Architecture: iphoneos-arm
+Name: 改值球
+Depends: mobilesubstrate
+Description: 悬浮球内存改值工具，支持按 App 勾选启用，int32 精确搜索与修改。
+Maintainer: ogu
+Section: Tweaks
+Installed-Size: 23
+Filename: ./debs/ValueBall-0.6-rootful.deb
+Size: 23594
+MD5sum: e300c316f138f115269c94ce7e54a354
+SHA1: 717b0b8130dca2ad83353ca01dd5d2cde7bab0fc
+SHA256: 7a94a2d40d15c7ce642fe4801f61dae2c2f95598d468896a402c219329d7919f
+
+Package: com.ogu.valueball
+Version: 0.8.0
+Architecture: iphoneos-arm64
+Name: 改值球
+Depends: mobilesubstrate
+Description: 悬浮球内存改值工具，输入ID和数量直接替换第一格。
+Maintainer: ogu
+Section: Tweaks
+Installed-Size: 25
+Filename: ./debs/ValueBall-0.8-rootless.deb
+Size: 26288
+MD5sum: 685c2768b75cdd855c5ab8a20e110990
+SHA1: 014575665aa4a85e12eea44dde06fafd71980a92
+SHA256: daa2f038d0a29f08735a1129ce629a540c2f948c850356a0c2defbe98736a8b4
+
+Package: com.ogu.valueball
+Version: 0.8.0
+Architecture: iphoneos-arm
+Name: 改值球
+Depends: mobilesubstrate
+Description: 悬浮球内存改值工具，输入ID和数量直接替换第一格。
+Maintainer: ogu
+Section: Tweaks
+Installed-Size: 25
+Filename: ./debs/ValueBall-0.8-rootful.deb
+Size: 26150
+MD5sum: 722ba4ebfda1cee194191869340e4e6e
+SHA1: 380eed49a67ab95e8b244e82e8e2ab027d550e48
+SHA256: aea37c5468b5690b058026305075bd654651c09ae4451a36f5ec4f273e2403c0
+
+Package: com.ogu.valueball
+Version: 0.10.0
+Architecture: iphoneos-arm64
+Name: 改值球
+Depends: mobilesubstrate
+Description: 悬浮球内存改值工具，输入ID和数量直接替换第一格。
+Maintainer: ogu
+Section: Tweaks
+Installed-Size: 26
+Filename: ./debs/ValueBall-0.10-rootless.deb
+Size: 27122
+MD5sum: acfa87a6c8406e823578282f081f2412
+SHA1: 6ec141ee83d47908b978545f9b53cf54ac382031
+SHA256: a45235c9ff844fe04f445e369c1abe6cb60446113739ed3de3db89dc0df248f7
+
+Package: com.ogu.valueball
+Version: 0.10.0
+Architecture: iphoneos-arm
+Name: 改值球
+Depends: mobilesubstrate
+Description: 悬浮球内存改值工具，输入ID和数量直接替换第一格。
+Maintainer: ogu
+Section: Tweaks
+Installed-Size: 26
+Filename: ./debs/ValueBall-0.10-rootful.deb
+Size: 27078
+MD5sum: 66dbbc60ab3bb9658d0c1d397c54650c
+SHA1: 01ff01f25d0c871eec0f090495ebfb5fb3398b05
+SHA256: b6756e1ea6c5b57762f5491c14afc7cc05721369ebb5893104f11148f22d3dfe
+
+Package: com.ogu.valueball
+Version: 0.11.0
+Architecture: iphoneos-arm64
+Name: 改值球
+Depends: mobilesubstrate
+Description: 悬浮球内存改值工具，输入ID和数量直接替换第一格。
+Maintainer: ogu
+Section: Tweaks
+Installed-Size: 26
+Filename: ./debs/ValueBall-0.11-rootless.deb
+Size: 27262
+MD5sum: 9c2baed675da1c975447b29fb54d711f
+SHA1: 505948e191ff585f9364d463bce1940928e2552f
+SHA256: 7ae179e20a28ef9e6a880bcec7b1d82fdaea3edf29d5a3f1e9fb37569e377871
+
+Package: com.ogu.valueball
+Version: 0.11.0
+Architecture: iphoneos-arm
+Name: 改值球
+Depends: mobilesubstrate
+Description: 悬浮球内存改值工具，输入ID和数量直接替换第一格。
+Maintainer: ogu
+Section: Tweaks
+Installed-Size: 26
+Filename: ./debs/ValueBall-0.11-rootful.deb
+Size: 27180
+MD5sum: 86a2e6d8c1d21fa5c08f00a1ecd23f43
+SHA1: 57cc4408a2e6548c7f0650d78d0a2fdd5d0b5c3d
+SHA256: 81bbf95527c5cc15c1dc042d907a0e67a318d52099d6ed4c09fc7eb41a6492f5
+
+Package: com.ogu.valueball
+Version: 0.12.0
+Architecture: iphoneos-arm64
+Name: 改值球
+Depends: mobilesubstrate
+Description: 悬浮球内存改值工具，输入ID和数量直接替换第一格。
+Maintainer: ogu
+Section: Tweaks
+Installed-Size: 28
+Filename: ./debs/ValueBall-0.12-rootless.deb
+Size: 29182
+MD5sum: fd5d92d7ecd3b8f15c8aeb3e67577721
+SHA1: ea5d9ea3474371af645a99f6d497fb1d44bcec1e
+SHA256: 8bfe014911d88281d7fba006f99ece721cc864fbecc4fd3592d19c7b03e63de5
+
+Package: com.ogu.valueball
+Version: 0.12.0
+Architecture: iphoneos-arm
+Name: 改值球
+Depends: mobilesubstrate
+Description: 悬浮球内存改值工具，输入ID和数量直接替换第一格。
+Maintainer: ogu
+Section: Tweaks
+Installed-Size: 28
+Filename: ./debs/ValueBall-0.12-rootful.deb
+Size: 29104
+MD5sum: 411a15e88d5c44d2c923ec4352906e08
+SHA1: 20685f82f316ea9be1a42a47eb5ff3b2024e1470
+SHA256: bf93898c8e327683b7fe022afb96897713421f209d03cb86d845c15b420ea13a
+
+Package: com.ogu.valueball
+Version: 0.13.0
+Architecture: iphoneos-arm64
+Name: 改值球
+Depends: mobilesubstrate
+Description: 悬浮球内存改值工具，输入ID和数量直接替换第一格。
+Maintainer: ogu
+Section: Tweaks
+Installed-Size: 29
+Filename: ./debs/ValueBall-0.13-rootless.deb
+Size: 30208
+MD5sum: b62edb6f6b6dada5e789626da352c82a
+SHA1: 80f3f7617ac3fad8a3c085f50e4d31bbc7cf1724
+SHA256: c350142ca178d68a935bab932f2916765a81b568dc2e57db9854089f44b7c6ae
+
+Package: com.ogu.valueball
+Version: 0.13.0
+Architecture: iphoneos-arm
+Name: 改值球
+Depends: mobilesubstrate
+Description: 悬浮球内存改值工具，输入ID和数量直接替换第一格。
+Maintainer: ogu
+Section: Tweaks
+Installed-Size: 29
+Filename: ./debs/ValueBall-0.13-rootful.deb
+Size: 30184
+MD5sum: c4d8269e535f6c4e357a7d3381c0fd25
+SHA1: bddf576a18437ff8d55fde47d19c1f0ec227e735
+SHA256: 0bfed00f7dd3ff2330b8fa7e2f5a0b9b64f4a4bc57d189161c5ca227dade8536
+
+Package: wiki.qaq.trollfools
+Version: 4.4-257
+Architecture: iphoneos-arm64
+Name: TrollFools
+Description: 应用注入工具（越狱安装版）：以系统应用身份安装，可读取完整应用列表并注入 dylib。正常的个人签名版本没有 platform-application 权限，读不到别的 App。
+Maintainer: ogu
+Section: Tweaks
+Installed-Size: 6040
+Filename: ./debs/TrollFools-4.4-257-rootless.deb
+Size: 6185756
+MD5sum: 926094d184469ebcaa1e4f34eca6ee12
+SHA1: 276edde29a1c5c3cb62e3ed09f0dd55fcfdf4c77
+SHA256: f8b77447887586753e0bf0ba8a3a95830c950539186c4a10e3244236814caeef
+
+Package: wiki.qaq.trollfools
+Version: 4.4-257
+Architecture: iphoneos-arm
+Name: TrollFools
+Description: 应用注入工具（越狱安装版）：以系统应用身份安装，可读取完整应用列表并注入 dylib。正常的个人签名版本没有 platform-application 权限，读不到别的 App。
+Maintainer: ogu
+Section: Tweaks
+Installed-Size: 6040
+Filename: ./debs/TrollFools-4.4-257-rootful.deb
+Size: 6185646
+MD5sum: 5c94dd8cbd046a21c0e3fb4d140af99a
+SHA1: 50fea69cbfc1c4504aee45bae3b27c955812892e
+SHA256: af6f291d00e81306200bd4d02cbb29e088fa88df40051be44384ea376f391ad2
+
+Package: com.kj.remote.cleanup
+Version: 1.0
+Architecture: all
+Name: KJ 残留清理
+Description: 装一次即删除所有 KJRemote/KJSettings 残留文件（两个越狱方案的目录都清），装完 respring，再装 2.3。
+Maintainer: kj
+Section: Tweaks
+Installed-Size: 1
+Filename: ./debs/KJRemote-清理包-1.0.deb
+Size: 894
+MD5sum: 687a6accd9a5e7aa50d17a43c18eeb4a
+SHA1: 534bf90727a7791acc4bc88271c96d4334271aaf
+SHA256: 676786f4ea7c1c97586cfe93412edeb96103cdfe3915a973ed721eaf42e1cbc7
